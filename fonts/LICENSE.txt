@@ -1,0 +1,6 @@
+DejaVu Sans and DejaVu Sans Bold (fonts/DejaVuSans.ttf and
+fonts/DejaVuSans-Bold.ttf) are free fonts distributed under the DejaVu
+license, based on the Bitstream Vera license. They may be used, copied,
+modified and redistributed freely, provided the copyright and permission
+notices are preserved. Full license text:
+https://dejavu-fonts.github.io/
